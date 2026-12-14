@@ -14,8 +14,9 @@ REQUIRED = [
     "LOCK THE CHARACTER", "EVERY SHOT", "ONE VOICE", "POLISH", "IF IT BREAKS",
     "Sheet", "seed", "LoRA", "reference", "Negative", "voice", "Lip-sync",
     "Ambience", "music", "SFX", "upscale", "fps", "interpolate", "Export",
-    "->", "[CHARACTER", "[ACTION", "[EXPRESSION]", "[CAMERA]", "[LIGHTING]",
-    "[BACKGROUND", "[STYLE]", "Regenerate",
+    "->", "[CHARACTER", "[ACTION", "[EXPRESSION: calm]", "[CAMERA: medium]",
+    "[LIGHTING: soft day]", "[BACKGROUND", "[STYLE: flat 2D]", "Regenerate",
+    "TTS/clone", "British", "never changed", "Record voice first", "LUFS",
 ]
 
 

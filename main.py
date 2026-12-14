@@ -3,11 +3,11 @@ import os
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "1 LOCK THE CHARACTER: 5 anchors, e.g. Mira: freckle by left eye, teal bob, yellow coat #F2C230, 3 heads tall, red kite. Sheet: front, side, back, 6 expressions, 4 poses. LoRA (20 crops) or image reference, weight 0.8. Same seed and sheet each shot.\n"
-    "2 EVERY SHOT: [CHARACTER: paste anchors][ACTION: one][EXPRESSION][CAMERA][LIGHTING][BACKGROUND: saved plate][STYLE]. Negative: new outfit, other hair, extra fingers. 3-5 s shots, each from the last frame before. Anchor off sheet? Regenerate.\n"
-    "3 ONE VOICE: voice ID (girl, 10, bright, mid-high, 150 words/min), stability 0.6, 0.3 s gaps. Lip-sync close-ups after picture lock. Ambience per place, music 10 dB under voice, SFX on action, -14 LUFS.\n"
-    "4 POLISH in order: deflicker, fix faces, interpolate to 24 fps, upscale 2x. Export H.264 1080p 12 Mbps, AAC 192k.\n"
-    "5 IF IT BREAKS: drift -> reference 0.9; outfit -> repaste anchors; voice -> stability 0.75; lips late -> shift audio; flicker -> denoise 0.35."
+    "1 LOCK THE CHARACTER: your 5 anchors, never changed (e.g. left-eye freckle, teal bob, yellow coat #F2C230, 3 heads tall, red kite). Sheet: front/side/back, 6 expressions, 4 poses. LoRA or sheet reference 0.8, same seed each shot.\n"
+    "2 EVERY SHOT: [CHARACTER: paste anchors][ACTION: one][EXPRESSION: calm][CAMERA: medium][LIGHTING: soft day][BACKGROUND: saved plate][STYLE: flat 2D]. Negative: new outfit/hair, extra fingers. 3-5 s shots, each from last frame. Off sheet? Regenerate.\n"
+    "3 ONE VOICE: TTS/clone ID: girl, 10, bright British, 150 wpm, stability 0.6. Record voice first; 0.3 s gaps. Lip-sync close-ups after picture lock. Ambience per place, music 10 dB under voice, SFX on action, -14 LUFS.\n"
+    "4 POLISH in order: deflicker, fix faces, interpolate 24 fps, upscale 2x. Export H.264 1080p 12 Mbps, AAC 192k.\n"
+    "5 IF IT BREAKS: drift -> reference 0.9; outfit -> repaste anchors; voice -> stability 0.8; lips late -> shift audio; flicker -> denoise 0.35."
 )
 
 
